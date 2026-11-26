@@ -49,30 +49,54 @@
             <p class="eyebrow">What we’re building</p>
             <h2 id="platform-title">One camera.<br class="desktop-break"> A fuller picture.</h2>
           </div>
-          <p>We’re developing a subscription service to help physiotherapy clinics explore movement and body analysis using a smartphone camera. The platform brings together work on 3D pose and mesh reconstruction, with body composition and joint loading on our research roadmap. ScAit is at an early stage, and validating each estimate is part of the work ahead.</p>
+          <p>We’re developing a subscription platform to help physiotherapy clinics turn smartphone recordings into interpretable movement and body information. Our aim is to help clinicians describe posture and mobility, review joint movement, and follow changes between assessments. ScAit is at an early stage, with work on 3D reconstruction and further research into body composition and joint loading.</p>
         </div>
         <div class="capabilities">
           <article>
             <p class="card-label">In development</p>
             <h3>3D pose estimation</h3>
-            <p>Reconstruct a 3D skeleton from smartphone video to explore posture, joint angles, and how the body moves over time.</p>
+            <p>Estimate the positions of body landmarks across video frames and reconstruct a 3D skeleton. This provides a basis for exploring posture, hip and knee angles, range of motion, and how movement changes through a step.</p>
           </article>
           <article>
             <p class="card-label">In development</p>
             <h3>3D mesh reconstruction</h3>
-            <p>Recreate the body’s surface as a 3D mesh from camera footage, providing a digital representation of body shape and movement.</p>
+            <p>Reconstruct an estimated body surface from camera footage. The resulting 3D mesh represents body shape and posture, giving clinicians another way to inspect the body alongside the skeletal view.</p>
           </article>
           <article>
             <p class="card-label">Research roadmap</p>
             <h3>Body composition</h3>
-            <p>Investigate estimates of body fat percentage and muscle percentage from camera-based body shape models.</p>
+            <p>Investigate how camera-based body shape models could support estimates of body fat percentage and muscle percentage. These model-based estimates will need validation against reference measurements.</p>
           </article>
           <article>
             <p class="card-label">Research roadmap</p>
             <h3>Joint loading</h3>
-            <p>Explore how reconstructed movement can support biomechanical estimates of the forces acting on joints, helping us study the stress they experience.</p>
+            <p>Research how reconstructed movement and body geometry could be combined with biomechanical models to estimate forces acting on joints. This work explores how joints are loaded during movement and requires further validation.</p>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section class="shell workflow" id="how-it-works" aria-labelledby="workflow-title">
+      <div class="section-intro">
+        <div>
+          <p class="eyebrow">The workflow we’re building</p>
+          <h2 id="workflow-title">From smartphone video<br class="desktop-break"> to a clinical conversation.</h2>
+        </div>
+        <p>Our goal is to give physiotherapists a practical way to review a patient’s movement and explain what they observe, using recordings from a smartphone camera.</p>
+      </div>
+      <div class="workflow-steps">
+        <article>
+          <h3>Record a movement</h3>
+          <p>A clinician records a patient walking or performing a selected movement. Camera position, visibility, and recording conditions matter when comparing assessments over time.</p>
+        </article>
+        <article>
+          <h3>Reconstruct the body</h3>
+          <p>Computer vision tracks body landmarks through the footage. Pose estimation creates a 3D skeleton, while mesh reconstruction estimates the body’s surface, providing representations for movement and shape analysis.</p>
+        </article>
+        <article>
+          <h3>Explore the assessment</h3>
+          <p>We’re developing visualisations of reconstructed movement and joint-angle estimates. The aim is to help clinicians inspect an assessment, discuss findings with patients, and explore changes alongside their clinical examination.</p>
+        </article>
       </div>
     </section>
 
@@ -80,6 +104,7 @@
       <div class="research-copy">
         <p class="eyebrow">Research</p>
         <h2 id="research-title">Research behind the vision.</h2>
+        <p>ScAit is being developed in the <a href="https://scai.ethz.ch/">Spinal Cord Injury &amp; Artificial Intelligence (SCAI) Lab</a> at ETH Zürich, within the <a href="https://hest.ethz.ch/en/">Department of Health Sciences and Technology (D-HEST)</a>.</p>
         <p>The featured paper studies single-camera 3D pose estimation for gait assessment in people with spinal cord injury. It compares estimated movement with laboratory motion capture and provides context for our work on movement reconstruction.</p>
         <p>Related research has also investigated smartphone images for body fat estimation. ScAit’s body composition and joint-loading features are research goals that require their own validation.</p>
         <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9657201/">Read the smartphone body fat study</a> by Farina et al., published in <i>Sensors</i> (2022).</p>
@@ -112,4 +137,3 @@
   </footer>
 </body>
 </html>
-
